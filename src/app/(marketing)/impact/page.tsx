@@ -41,6 +41,12 @@ const projects = [
   },
 ]
 
+// Hosted on Young and Alive Initiative's YouTube channel
+const videos = [
+  { id: 'BEMQSC0N1Xw', title: 'Young and Alive Summit 2023 Highlights' },
+  { id: 'F8GEvlIkmEk', title: 'Young & Alive Summit 2024 Video Report' },
+]
+
 const goals = [
   'Recruit 10 more creatives',
   'Give them direct livelihood support',
@@ -128,6 +134,30 @@ export default function ImpactPage() {
               </div>
             ))}
           </div>
+        </div>
+      </div>
+
+      {/* Videos */}
+      <div className={`${container} pt-24`}>
+        <p className={eyebrow}>Watch</p>
+        <h2 className="text-4xl font-black text-white mb-12">Young &amp; Alive Summit</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {videos.map((v) => (
+            <figure key={v.id}>
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${v.id}`}
+                title={v.title}
+                loading="lazy"
+                allow="encrypted-media; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+                className="w-full aspect-video rounded-2xl border border-white/8"
+              />
+              <figcaption className="text-sm text-white/50 mt-3">
+                {v.title}. Video: Young and Alive Initiative.
+              </figcaption>
+            </figure>
+          ))}
         </div>
       </div>
 
