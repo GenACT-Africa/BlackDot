@@ -41,6 +41,19 @@ const projects = [
   },
 ]
 
+// Hosted on Young and Alive Initiative's YouTube channel
+const videos = [
+  { id: 'BEMQSC0N1Xw', title: 'Young and Alive Summit 2023 Highlights' },
+  { id: 'F8GEvlIkmEk', title: 'Young & Alive Summit 2024 Video Report' },
+]
+
+const musicVideos = [
+  { id: 'sBKFEVuO8jg', title: 'Musa – Ammy Chiba & Zill Vega' },
+  { id: '8n7ZgbOhfdY', title: 'Nipe Changu – Ammy Chiba, Miss Geez & Siana' },
+  { id: '82fK1BZHcW0', title: 'Condom – Zill Vega' },
+  { id: 'QtsSeSfaAvU', title: 'Sukari Guru – Ammy Chiba, Zill Vega, Miss Geezy & Mtafya' },
+]
+
 const goals = [
   'Recruit 10 more creatives',
   'Give them direct livelihood support',
@@ -131,10 +144,57 @@ export default function ImpactPage() {
         </div>
       </div>
 
+      {/* Videos */}
+      <div className={`${container} pt-24`}>
+        <p className={eyebrow}>Watch</p>
+        <h2 className="text-4xl font-black text-white mb-12">Young &amp; Alive Summit</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {videos.map((v) => (
+            <figure key={v.id}>
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${v.id}`}
+                title={v.title}
+                loading="lazy"
+                allow="encrypted-media; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+                className="w-full aspect-video rounded-2xl border border-white/8"
+              />
+              <figcaption className="text-sm text-white/50 mt-3">
+                {v.title}. Video: Young and Alive Initiative.
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+
+      {/* Music videos */}
+      <div className={`${container} pt-24`}>
+        <p className={eyebrow}>Watch</p>
+        <h2 className="text-4xl font-black text-white mb-12">Music from Young and Alive</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {musicVideos.map((v) => (
+            <figure key={v.id}>
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${v.id}`}
+                title={v.title}
+                loading="lazy"
+                allow="encrypted-media; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+                className="w-full aspect-video rounded-2xl border border-white/8"
+              />
+              <figcaption className="text-sm text-white/50 mt-3">
+                {v.title}. Video: Young and Alive Initiative.
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+
       {/* Plans and involvement */}
       <div className={`${container} py-24 grid grid-cols-1 md:grid-cols-2 gap-12`}>
         <div>
-          <p className={eyebrow}>Plans for 2027</p>
           <h2 className="text-4xl font-black text-white mb-6">Help us grow</h2>
           <p className="text-white/60 leading-relaxed mb-4">
             We aim to secure unrestricted funding that is not tied to specific project deliverables.
