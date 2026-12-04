@@ -7,6 +7,7 @@ const links = {
     { label: 'Talents', href: '/talents' },
     { label: 'Projects', href: '/projects' },
     { label: 'About', href: '/about' },
+    { label: 'Social Impact', href: '/impact' },
   ],
   Support: [
     { label: 'Book a Session', href: '/book' },
