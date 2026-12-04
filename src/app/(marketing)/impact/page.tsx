@@ -164,7 +164,6 @@ export default function ImpactPage() {
       {/* Plans and involvement */}
       <div className={`${container} py-24 grid grid-cols-1 md:grid-cols-2 gap-12`}>
         <div>
-          <p className={eyebrow}>Plans for 2027</p>
           <h2 className="text-4xl font-black text-white mb-6">Help us grow</h2>
           <p className="text-white/60 leading-relaxed mb-4">
             We aim to secure unrestricted funding that is not tied to specific project deliverables.
